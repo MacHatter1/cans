@@ -1,4 +1,4 @@
-<!-- One crate in each pull request: add or change cans/NAME.toml, and no other file. -->
+<!-- One crate in each pull request: add or change cans/NAME.toml, and no other file but the version's recipe, recipes/NAME/VERSION.toml, if it has one. -->
 
 **What this does**: <!-- a new crate, a new version, a withdrawn version, or another owner -->
 
