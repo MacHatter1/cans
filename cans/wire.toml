@@ -1,0 +1,11 @@
+schema = 1
+owner = "roflcopterpanda"
+owner-id = 99596754
+
+[[version]]
+version = "0.3.0"
+repository = "https://github.com/roflcopterpanda/rattle-network"
+folder = "wire"
+commit = "e7daa9b7e158ece87089ca69c46a1b26faa4b124"
+sha256 = "e57fb4818288259f1ae426fd88d6f970c786b327e725b7b8e74320b1fcad1369"
+recipe = "b667e36cd26590b5366ac292e509082a09c9a64f992c9b750afcaabad9cba3dd"
