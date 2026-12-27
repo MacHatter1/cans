@@ -54,6 +54,11 @@
             "type": "string",
             "pattern": "^[0-9a-f]{64}$"
           },
+          "recipe": {
+            "description": "The SHA-256 of recipes/NAME/VERSION.toml, for a version whose author keeps no packaging files.",
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
           "yanked": {
             "description": "Why new projects should not select this version.",
             "type": "string",

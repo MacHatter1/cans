@@ -3,8 +3,9 @@ owner = "BackendCat"
 owner-id = 198062520
 
 [[version]]
-version = "0.2.0"
+version = "0.4.0"
 repository = "https://github.com/BackendCat/unsatcert"
 folder = "checker"
-commit = (the commit the author merges)
-sha256 = (written by rack can prepare for that commit)
+commit = "6d3c2f8e0bc3d8264be572624287b543f7249c91"
+sha256 = "71bae8b0f7bc50375c5b8e9545da80463cfad15035e92e6b3a4ad61628e8b6a1"
+recipe = "c93c13ebf915e19fc99295734e3dc613b96ee48e8cde2847e6aebd5844ef549f"

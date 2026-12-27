@@ -1,0 +1,11 @@
+schema = 1
+owner = "jowharshamshiri"
+owner-id = 8168645
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/jowharshamshiri/garter"
+folder = "garter"
+commit = "620508071ee19f7efabd8cee879b4a2d7f2dd8b6"
+sha256 = "4ad6e87245284ea7cee80cbd5a471a079498627777a833a05a5b67d5b1a46bc3"
+recipe = "e0be5317dc7719e25061c93fd5af7d1f55c424c2614de11e54c8e728c8b1d816"
