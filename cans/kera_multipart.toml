@@ -1,0 +1,11 @@
+schema = 1
+owner = "benelog"
+owner-id = 910151
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/benelog/keratine"
+folder = "kera-multipart"
+commit = "6862332a0ce185b8f64560b826159f6340621bc2"
+sha256 = "bb718e3d1be2b2d879a273b6ca7ebd5fd928ccf62d1a5dc65bb238bbafd78407"
+recipe = "b53663a83ca584b5fcc59b34bed1003c29be31a99318e70e3c3fb7df053f2b66"
