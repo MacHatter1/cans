@@ -19,6 +19,7 @@ repository. Once it is merged by the community, the crate is available in the re
 | Folder | Holds |
 |---|---|
 | `cans/` | an entry for each can, `NAME.toml` |
+| `recipes/` | the packaging of a version whose author keeps none in the repository, `NAME/VERSION.toml` |
 | `schema/` | the format of an entry, for editors |
 
 RattleRack is independent, community-operated tooling, not affiliated with or endorsed by Rattle's authors. Rattle is an

@@ -1,7 +1,7 @@
 # How to submit a crate, or change its entry
 
-A pull request here changes one file, `cans/NAME.toml`, the entry of the crate NAME. The source stays in your own
-repository. rack's guide [Submit a crate](https://rattlerack.com/docs/how-to/publish-a-can)
+A pull request here changes one file, `cans/NAME.toml`, the entry of the crate NAME, and adds a second one only for a
+version [with a recipe](#add-a-version-with-a-recipe). The source stays in its author's repository. rack's guide [Submit a crate](https://rattlerack.com/docs/how-to/publish-a-can)
 says how to get a crate ready.
 
 ## Add a version
@@ -21,6 +21,24 @@ says how to get a crate ready.
 4. Open a pull request from your fork of this repository, using its template.
 
 Each crate that yours depends on must be published first.
+
+## Add a version with a recipe
+
+A crate whose author wants no packaging files in the repository is added with a **recipe**: its `rack.toml`, kept here as
+`recipes/NAME/VERSION.toml`. The author can write it, or anyone else to whom the author has agreed.
+
+1. Clone the author's repository, and check out the release's tag. Nothing in it changes.
+2. Write `recipes/NAME/VERSION.toml` in your fork: the crate's `rack.toml`, with the release's version. Its description and homepage say what
+   the author says, and its licence is the one of the author's `LICENSE`.
+3. In the crate's folder of the clone, on Ubuntu 24.04, run
+   `rack can prepare --recipe PATH/TO/recipes/NAME/VERSION.toml --out ~/prepared`. It builds the crate with every proof checked and runs
+   its tests.
+4. Add the table from `~/prepared/version.toml` to `cans/NAME.toml`. Its `recipe` is the SHA-256 of the recipe, so prepare again if you change
+   that. The entry's `owner` is the author.
+5. Open one pull request with the entry and the recipe.
+
+Every version has a recipe of its own, and a published version's recipe never changes. A crate whose folder has a `rack.toml` of its author's
+takes none.
 
 ## Withdraw a version, or hand the crate over
 
