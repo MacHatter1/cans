@@ -21,6 +21,6 @@ repository. Once it is merged by the community, the crate is available in the re
 | `cans/` | an entry for each can, `NAME.toml` |
 | `schema/` | the format of an entry, for editors |
 
-RattleRack is independent tooling, not affiliated with or endorsed by Rattle's authors. Rattle is an
+RattleRack is independent, community-operated tooling, not affiliated with or endorsed by Rattle's authors. Rattle is an
 experimental research language: a proof checked here is a check by that research toolchain, not a security review and not
 a production-safety guarantee.
