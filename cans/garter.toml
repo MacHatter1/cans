@@ -9,3 +9,11 @@ folder = "garter"
 commit = "620508071ee19f7efabd8cee879b4a2d7f2dd8b6"
 sha256 = "4ad6e87245284ea7cee80cbd5a471a079498627777a833a05a5b67d5b1a46bc3"
 recipe = "e0be5317dc7719e25061c93fd5af7d1f55c424c2614de11e54c8e728c8b1d816"
+
+[[version]]
+version = "0.1.1"
+repository = "https://github.com/jowharshamshiri/garter"
+folder = "garter"
+commit = "4344c2073278bde7c6205cb1c1d066f9cc8b4c60"
+sha256 = "9baba48e5e94f944e8c87357a9189de209b549dd3c729c51876679718b110a8f"
+recipe = "594da6a9aa55d63bb59a7bb7a46fcc835fff07fbb69e0270008e849ab7521971"

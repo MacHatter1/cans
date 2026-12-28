@@ -15,3 +15,10 @@ repository = "https://github.com/jowharshamshiri/nest"
 folder = "."
 commit = "120508f104891b628dc258e15a96f0485a57e7d3"
 sha256 = "63081b3d929e9f48a3e67b857480f5c62b9da3aafad0e77ce193ea424eb96762"
+
+[[version]]
+version = "0.4.104"
+repository = "https://github.com/jowharshamshiri/nest"
+folder = "."
+commit = "bec5d8b4d36c49686730c7425dc307a6e8cb8154"
+sha256 = "d17e5a27c5339a8f1292f0f20f2aaa32ea8ec5e8e95906905e703795c9e38a16"

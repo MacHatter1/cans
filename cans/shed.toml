@@ -8,3 +8,10 @@ repository = "https://github.com/jowharshamshiri/shed"
 folder = "."
 commit = "25faf804edf37886d2ea7eb745f549c540b246a2"
 sha256 = "1a3ef647636c9abbb7b0e86536566baedcdc8b1685b32a2a4bc09d8a095e5f9f"
+
+[[version]]
+version = "0.3.73"
+repository = "https://github.com/jowharshamshiri/shed"
+folder = "."
+commit = "7ded160d50bc8b8369c503633ad4cf4091234721"
+sha256 = "47a7c779112d68ae42ff6e48a19e32a5f61fd5bd9fc8f3b16405a64217b4a664"

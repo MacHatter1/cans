@@ -8,3 +8,10 @@ repository = "https://github.com/jowharshamshiri/diamondback"
 folder = "."
 commit = "a70e84f18ad77179c06059966a6fb0e4085f27ba"
 sha256 = "bc72fd8b8e12273f857662a1766d7469b736c8368073b3dc6cf3b6b0c8d224e3"
+
+[[version]]
+version = "0.7.185"
+repository = "https://github.com/jowharshamshiri/diamondback"
+folder = "."
+commit = "6c72718eed5b8db98819a64534fed5bfc0dcbec7"
+sha256 = "850b0f3fcbd09b6549906ac14d4694a32896f5d062d271381c9d725c4e861051"

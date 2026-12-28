@@ -22,3 +22,10 @@ repository = "https://github.com/jowharshamshiri/snip"
 folder = "."
 commit = "328d24dc6943ca15251d5f18f549cc0a160cca94"
 sha256 = "45f45455a04a6154d9afa507cf45791338ade617cb5ee804742208dad631d2d2"
+
+[[version]]
+version = "0.8.131"
+repository = "https://github.com/jowharshamshiri/snip"
+folder = "."
+commit = "8bb858abfb13eb573ea6e683391f0246f25d37dc"
+sha256 = "5b123444382691b4b84586c33607f34edc4fcd1b2e242f68d4cfed947b907641"
