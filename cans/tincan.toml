@@ -15,3 +15,10 @@ repository = "https://github.com/jowharshamshiri/tincan"
 folder = "."
 commit = "2c55ac59b9a3f65f012876913b3226a46b741d77"
 sha256 = "dcf07f60bc2e34abba78f1553d85836d9de4d5ff8e829a4f4ecc17d3a255d546"
+
+[[version]]
+version = "0.6.41"
+repository = "https://github.com/jowharshamshiri/tincan"
+folder = "."
+commit = "d7550be7d4c47f071a9a14c064af102702ac819f"
+sha256 = "005186da5558f60646ebb41d9df0f1dfb8861b6a9377d9ac085b97cee5957901"

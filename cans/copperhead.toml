@@ -8,3 +8,10 @@ repository = "https://github.com/jowharshamshiri/copperhead"
 folder = "."
 commit = "df8c6df2d4f1832751df110ef9b0f2716bdcd5b2"
 sha256 = "d3bf87664e238d83470988d07f5b9346845d319dd1b095bb016a917a60c7b5ad"
+
+[[version]]
+version = "0.5.95"
+repository = "https://github.com/jowharshamshiri/copperhead"
+folder = "."
+commit = "8d9c3077b4dd0859c10ab0bbf02a956e335c71d6"
+sha256 = "0f87f0cb3eff035a3ff92c32c61fc61b8a77b9c8376e4b22634d7884b18f39a1"

@@ -15,3 +15,10 @@ repository = "https://github.com/jowharshamshiri/hatch"
 folder = "."
 commit = "bf487746c93fef34b0e38997df1e9c525d6f941f"
 sha256 = "2dcda1834c810761e7bd9b83960ae80827ac852188cf604bdf6e57ac8df45997"
+
+[[version]]
+version = "0.5.175"
+repository = "https://github.com/jowharshamshiri/hatch"
+folder = "."
+commit = "ff5c87e4efd3e8b7d3815c29b9ff2369e21fdb3b"
+sha256 = "55f813dd9d765a71f1469cf03628f007220309c3c0f2122844e951b8e93e7f9c"
