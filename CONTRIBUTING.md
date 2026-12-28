@@ -17,7 +17,7 @@ says how to get a crate ready.
    owner-id = 583231
    ```
 
-   `gh api user --jq .id` prints your id. The login named here becomes the crate's owner.
+   `gh api user --jq .id` prints your id. The GitHub username named here becomes the crate's owner.
 4. Open a pull request from your fork of this repository, using its template.
 
 Each crate that yours depends on must be published first.

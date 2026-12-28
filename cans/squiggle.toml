@@ -15,3 +15,10 @@ repository = "https://github.com/jowharshamshiri/squiggle"
 folder = "."
 commit = "986a94bfe57900d6e7703f575846716fe42b2256"
 sha256 = "1294a8a68c490ca647ba608f782446ffc28b83cdd7190068d2e911611c95ca9a"
+
+[[version]]
+version = "0.5.273"
+repository = "https://github.com/jowharshamshiri/squiggle"
+folder = "."
+commit = "7e0eae62be132ae3b4518fa1e3372eb5fa729f57"
+sha256 = "ff4a91c903058bf1d7178c6732311c67de2fbe955a4fe40edc1912e991784e6c"

@@ -15,3 +15,10 @@ repository = "https://github.com/jowharshamshiri/vertebra"
 folder = "."
 commit = "9462b45b3f0ab16732da788a95ed334fd755f639"
 sha256 = "4db3514a03cbd4951774472118e519879f6ec740dfb9ebfb4786a6e9eb0525c9"
+
+[[version]]
+version = "0.5.91"
+repository = "https://github.com/jowharshamshiri/vertebra"
+folder = "."
+commit = "de96d6cf95d6d10947649bd3654f2f69266f8b0c"
+sha256 = "fbb86e87b3475a0ca4f41a13577b92bd9f51c235646af87e14149e7d88ac5a19"
