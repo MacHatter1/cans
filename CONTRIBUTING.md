@@ -22,6 +22,16 @@ says how to get a crate ready.
 
 Each crate that yours depends on must be published first.
 
+## Add a program
+
+A program, whose `rack.toml` says `kind = "bin"`, is added in the same way, and its entry looks the same. It takes rack 0.294 or
+newer: `rack --version` says which you have.
+
+- The can holds the program's source, never a built program: `rack install NAME` builds it on the computer of whoever installs it.
+- If it does not run on every computer, say what it needs in the table `host` of its `rack.toml`:
+  [What a program needs of the computer](https://rattlerack.com/docs/reference/cli#what-a-program-needs-of-the-computer).
+- Its name becomes a command, so it cannot be that of a standard one, such as `ls` or `test`.
+
 ## Add a version with a recipe
 
 A crate whose author wants no packaging files in the repository is added with a **recipe**: its `rack.toml`, kept here as
@@ -57,7 +67,8 @@ maintainer may yank or revoke a version without the owner.
 
 ## Once it is merged
 
-The crate is available in the registry: anyone adds it with `rack add NAME`. If a version cannot be published, because its source is
+The crate is available in the registry: anyone adds a library with `rack add NAME`, and installs a program with
+`rack install NAME`. If a version cannot be published, because its source is
 not what the entry says or a proof or test fails, you are told why in its pull request. Keep the commit where it is until the
 version is available; the registry serves its archive from then on, whatever becomes of your repository.
 
