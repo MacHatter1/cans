@@ -8,3 +8,10 @@ repository = "https://github.com/jowharshamshiri/larder"
 folder = "."
 commit = "90b96de2456337e30945e1946b6d3ccb9d247afb"
 sha256 = "4b0d2f1da451f0451255c0e6fe6ee6bec5909f7c7ab30718ec705a29e58c5765"
+
+[[version]]
+version = "0.4.57"
+repository = "https://github.com/jowharshamshiri/larder"
+folder = "."
+commit = "9e21f8595963cec10d5dfb877978a09f9ff4646c"
+sha256 = "e121ef37f11a68460e1f9d29c652d29fe6d18515181d0277d4ffbcd0a9507f01"

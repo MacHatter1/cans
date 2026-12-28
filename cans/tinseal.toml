@@ -8,3 +8,10 @@ repository = "https://github.com/jowharshamshiri/tinseal"
 folder = "."
 commit = "19f9735a4c104caf553812481a8ce24f786a4a9b"
 sha256 = "93293ce36bcc4f92a806c19eeeebe9d80fc4e020317c2f9c01eaf23d31d989e0"
+
+[[version]]
+version = "0.3.43"
+repository = "https://github.com/jowharshamshiri/tinseal"
+folder = "."
+commit = "f1a4b6a27c83479c3ec11780085d021e26fc48fe"
+sha256 = "ac4b17e6235f87274208135f1b3b21f6470158ea8d20e1bff4bf5ea716cbe66c"

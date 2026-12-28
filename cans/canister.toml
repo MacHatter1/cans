@@ -8,3 +8,10 @@ repository = "https://github.com/jowharshamshiri/canister"
 folder = "."
 commit = "bd9635b0fdee699c904c93b484b1c9f267a3b670"
 sha256 = "08af6038d68a12a4a8b403a2b4ab36969b55f608fc495111638f09ae8a530827"
+
+[[version]]
+version = "0.2.52"
+repository = "https://github.com/jowharshamshiri/canister"
+folder = "."
+commit = "64f55b4a1f891adf8e3f3b98f3d4a618a094fd24"
+sha256 = "49a612d802869bca1b5f063489c742c73c8f73d8aeae417ab514ab4d52cd722c"

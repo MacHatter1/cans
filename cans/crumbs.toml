@@ -15,3 +15,10 @@ repository = "https://github.com/jowharshamshiri/crumbs"
 folder = "."
 commit = "ea557c6183deb93079313554b0a1c10fac9504d1"
 sha256 = "926f43b61f44e67db4d01e614b2a2b049f9619aefb08a22b71d1acaaa78a60f2"
+
+[[version]]
+version = "0.4.91"
+repository = "https://github.com/jowharshamshiri/crumbs"
+folder = "."
+commit = "62b9425efc53a4b212b617bebf9eb64bb0abbc34"
+sha256 = "51edc5602a23fda8c75b7adba82f0337df1018cbf5a20490d5ff249660dfa4bb"
