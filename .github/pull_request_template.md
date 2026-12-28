@@ -2,7 +2,7 @@
 
 **What this does**: <!-- a new crate, a new version, a withdrawn version, or another owner -->
 
-**The crate**: <!-- its name and version, and a line on what it does -->
+**The crate**: <!-- a library or a program, its name and version, and a line on what it does -->
 
 - [ ] The commit is pushed to a branch or tag of a public repository on GitHub.
 - [ ] The version's table is the one `rack can prepare` wrote for that commit.
