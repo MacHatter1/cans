@@ -22,6 +22,9 @@ repository. Once it is merged by the community, the crate is available in the re
 | `recipes/` | the packaging of a version whose author keeps none in the repository, `NAME/VERSION.toml` |
 | `schema/` | the format of an entry, for editors |
 
+The entries, recipes and other files of this repository are under the [Apache License 2.0](LICENSE). A crate itself is under its author's
+licence, which its page on rattlerack.com names.
+
 RattleRack is independent, community-operated tooling, not affiliated with or endorsed by Rattle's authors. Rattle is an
 experimental research language: a proof checked here is a check by that research toolchain, not a security review and not
 a production-safety guarantee.
