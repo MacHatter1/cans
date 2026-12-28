@@ -15,3 +15,10 @@ repository = "https://github.com/jowharshamshiri/basilisk"
 folder = "."
 commit = "456d0b04358a2757aa1ab4778fdb1a9cb3bdc505"
 sha256 = "b456c90b803e085d25209bd63316efd9afd7002fc1bb173bb158105c5919c6ef"
+
+[[version]]
+version = "0.8.150"
+repository = "https://github.com/jowharshamshiri/basilisk"
+folder = "."
+commit = "83009572b3bd0fbd9ec212b67ee666d83332eb8b"
+sha256 = "0a256edf336adc9fcd74748685bd3e6bfe67289a30ed5fd9dd1b9028dae63489"

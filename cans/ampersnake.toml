@@ -8,3 +8,10 @@ repository = "https://github.com/jowharshamshiri/ampersnake"
 folder = "."
 commit = "5cd4fa565433f8b2fd4e4af67b1a511db7700f76"
 sha256 = "c62ccefca12eaf773fefae1e8311ddb906f55f9b2a93e1ca505fb23b576afdd4"
+
+[[version]]
+version = "0.3.71"
+repository = "https://github.com/jowharshamshiri/ampersnake"
+folder = "."
+commit = "96cf437c70fbed38a7ddef0dc69fda331a727f2d"
+sha256 = "9d20ea708c8ee4889fff9df632d6a9104aed7a8ac33fd94c09f9243e01c1b930"

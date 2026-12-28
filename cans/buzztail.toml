@@ -15,3 +15,10 @@ repository = "https://github.com/jowharshamshiri/buzztail"
 folder = "."
 commit = "3cbf5f5955563f1eaaf4046c7f3cd008a30e416f"
 sha256 = "52e2f113339a3219ad4019a68197f734284797d180d622ca15cf054a606df81f"
+
+[[version]]
+version = "0.5.37"
+repository = "https://github.com/jowharshamshiri/buzztail"
+folder = "."
+commit = "2bf421ed604b41ba6a5e3eb71c379bc7807a3032"
+sha256 = "d4b739ae1230aebd6cde9d45d8502193817dee1067a62c875a1703337f3c84a0"
