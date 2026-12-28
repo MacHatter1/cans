@@ -8,3 +8,10 @@ repository = "https://github.com/jowharshamshiri/slither"
 folder = "."
 commit = "4efb3580dbf05d93fbd4f79a0137c11084b05b3d"
 sha256 = "aa18b945299b6fead2012a3efc2025ce6c661a25cbac8ba6ed8c7447b6153622"
+
+[[version]]
+version = "0.5.93"
+repository = "https://github.com/jowharshamshiri/slither"
+folder = "."
+commit = "9abc409134c2544dc57138b6cf89aae3907278eb"
+sha256 = "611771a3d04b06335fbf21caaf6af846f5ad18714488ba5c2a71cb96d31e8d12"
