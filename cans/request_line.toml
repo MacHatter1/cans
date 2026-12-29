@@ -1,6 +1,7 @@
 schema = 1
 owner = "chtouroudev-ui"
 owner-id = 336216139
+bot = false
 
 [[version]]
 version = "0.14.0"
