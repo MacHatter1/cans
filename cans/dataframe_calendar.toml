@@ -1,0 +1,11 @@
+schema = 1
+owner = "alexvresearch"
+owner-id = 369076044
+
+[[version]]
+version = "0.4.0"
+repository = "https://github.com/alexvresearch/rattle-dataframe"
+folder = "dataframe_calendar"
+commit = "aafc03bde613f8493f01a4a024314c98a634fe70"
+sha256 = "1ec92aa580c747322b33a019d5b3be0db51b221070d3b9e1c3648b38d85782ae"
+recipe = "ebef52f80bdccf82af453ba55abe69a07166e1cc11244408fbcc2e98be4f8746"
