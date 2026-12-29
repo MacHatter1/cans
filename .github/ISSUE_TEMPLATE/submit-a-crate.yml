@@ -51,7 +51,7 @@ body:
     id: licence
     attributes:
       label: Licence
-      description: Its text has to be in the repository. rack can package crates under the first six today. For any other, we'll answer in this issue.
+      description: Its text has to be in the repository. rack can package crates under the first six today. The others will follow, and we'll tell you in this issue. For the GPL and LGPL, "or later" means that newer versions of the licence apply too, if you say so in your repository.
       options:
         - Apache-2.0
         - MIT
@@ -59,10 +59,14 @@ body:
         - BSD-3-Clause
         - ISC
         - Zlib
-        - GPL-3.0
-        - GPL-2.0
-        - LGPL-3.0
-        - LGPL-2.1
+        - GPL-3.0-only
+        - GPL-3.0-or-later
+        - GPL-2.0-only
+        - GPL-2.0-or-later
+        - LGPL-3.0-only
+        - LGPL-3.0-or-later
+        - LGPL-2.1-only
+        - LGPL-2.1-or-later
         - Other
     validations:
       required: true
