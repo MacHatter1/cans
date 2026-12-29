@@ -1,0 +1,11 @@
+schema = 1
+owner = "chtouroudev-ui"
+owner-id = 336216139
+
+[[version]]
+version = "0.14.0"
+repository = "https://github.com/chtouroudev-ui/Ironwire"
+folder = "crates/request_line"
+commit = "7970b09e7f0e4c0d9e68461825229b68158d8511"
+sha256 = "8683a5d1313bbd037f02e1d94ba6d6d4bb3b544e8149afd6adfa7a62e50bd931"
+recipe = "4dea3636cb38bc6b8cb29e2b3f61abed7a1f3ddf36ee33ed18951f4d6c44929e"
