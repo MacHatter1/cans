@@ -51,7 +51,7 @@ body:
     id: licence
     attributes:
       label: Licence
-      description: Its text has to be in the repository. rack can package the six named here today. If yours is another one, choose Other, and we'll answer in this issue.
+      description: Its text has to be in the repository. rack can package crates under the first six today. For any other, we'll answer in this issue.
       options:
         - Apache-2.0
         - MIT
@@ -59,6 +59,10 @@ body:
         - BSD-3-Clause
         - ISC
         - Zlib
+        - GPL-3.0
+        - GPL-2.0
+        - LGPL-3.0
+        - LGPL-2.1
         - Other
     validations:
       required: true
@@ -67,7 +71,7 @@ body:
     attributes:
       label: Which other licence
       description: Only if you chose Other.
-      placeholder: GPL-3.0-or-later
+      placeholder: MPL-2.0
   - type: textarea
     id: description
     attributes:
