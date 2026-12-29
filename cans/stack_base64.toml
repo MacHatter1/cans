@@ -1,0 +1,11 @@
+schema = 1
+owner = "rattle-stack"
+owner-id = 371195626
+
+[[version]]
+version = "0.4.1"
+repository = "https://github.com/rattle-stack/core"
+folder = "base64"
+commit = "ba6cd80a4eecdee858f9360568356b1b448d61ea"
+sha256 = "d6458c877f3d5df6cda1c82e8f74997a9010adcb4fb42ca4cf4d3e44788aff35"
+recipe = "5c2864eeafc9fed41da4c319fce9756341c5c9a301ed2af73321804883629b75"
