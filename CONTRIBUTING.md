@@ -1,5 +1,8 @@
 # How to submit a crate, or change its entry
 
+To have a crate added without preparing it yourself, [fill in the form](https://github.com/rattlerack/cans/issues/new?template=submit-a-crate.yml).
+The rest of this page is about pull requests.
+
 A pull request here changes one file, `cans/NAME.toml`, the entry of the crate NAME, and adds a second one only for a
 version [with a recipe](#add-a-version-with-a-recipe). The source stays in its author's repository. rack's guide [Submit a crate](https://rattlerack.com/docs/how-to/publish-a-can)
 says how to get a crate ready.
