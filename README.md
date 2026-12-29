@@ -9,6 +9,14 @@ exact commit of every published version. The source itself stays in its author's
 
 ## Submit a crate
 
+There are two ways:
+
+- **[Fill in the form](https://github.com/rattlerack/cans/issues/new?template=submit-a-crate.yml).** You say where the crate is, and someone from the
+  community prepares it. Your repository needs no new files.
+- **Open a pull request.** It takes a few more steps and is faster.
+
+### By a pull request
+
 A crate is prepared with rack. It is installed with apt, and `rack setup` then installs the Rattle toolchain:
 [Install rack](https://rattlerack.com/install) has the lines to run.
 
