@@ -25,6 +25,7 @@
   {
     "category": "Queues, storage and services",
     "crates": [
+      "fang_nats",
       "rattle_queue"
     ]
   },
