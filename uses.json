@@ -2,6 +2,7 @@
   {
     "category": "HTTP, URLs and networks",
     "crates": [
+      "fang",
       "request_line",
       "kera_multipart",
       "wire",
