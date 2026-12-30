@@ -1,0 +1,17 @@
+schema = 1
+archive = "ac4b17e6235f87274208135f1b3b21f6470158ea8d20e1bff4bf5ea716cbe66c"
+summary = "Every function of tinseal 0.3.43 but those that write a value as text ends and never panics, and no data passes a check for which there is no hash. That data passes only if its digest is the right one is tested, not proved."
+not-proved = [
+  "That `Ok` means that the data has one of the digests asked for. A check that let all data pass as soon as there is a hash would break no proof.",
+  "That only the hashes of the strongest algorithm count, and that `strongest` finds it.",
+  "How `parse` and `parse_lenient` read a string, and which hashes they keep, leave out or refuse.",
+  "That the digests are those of SHA-2, and that data in pieces gets the same answer as the whole.",
+]
+
+[[proved]]
+functions = ["Integrity::new", "Integrity::check", "Integrity::strongest"]
+says = "If an `Integrity` holds no hash, `check` returns the error `NoHash`, whatever the data, and `strongest` returns `None`. `Integrity::new` makes one that holds no hash."
+
+[[proved]]
+functions = ["Checker::new", "Checker::update", "Checker::finish"]
+says = "The same holds for data in pieces. If a `Checker` is made from an `Integrity` that holds no hash, `finish` returns `NoHash`, whatever `update` was given."

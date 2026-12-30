@@ -1,0 +1,22 @@
+schema = 1
+archive = "088d5ca4ebcdcd85475f3c77056fcd6b0e5692cdedbb4466c11cb6c4d48a9add"
+summary = "Every function of strike 0.9.138 ends and never panics, for every pattern and every text, and a match in a `&str` is always a part of that text. That it finds the matches that JavaScript finds is tested, not proved."
+not-proved = [
+  "That a match is the right one, that none is missed, and that a pattern is read as JavaScript reads it. A search that never found anything would break no proof.",
+  "That a match of `find_at` starts at `start` or after it, and that the matches of `matches` come in order and do not overlap.",
+  "That `as_str`, `group`, `group_range` and `name` give the right parts, and what `replace`, `replace_all` and `split` return.",
+  "That the places which `utf16` returns lie in the text.",
+  "That a search keeps to its limits of steps and memory, and how long it takes.",
+]
+
+[[proved]]
+functions = ["Regex::find", "Regex::find_at", "Match::start", "Match::end"]
+says = "If `Regex::find` or `find_at` returns a match, it starts no later than it ends. Both places are in the text, at an end of it or between two characters. `Match::start` and `Match::end` return them."
+
+[[proved]]
+functions = ["Regex::matches", "<Matches as Iterator>::next"]
+says = "Each match that `Regex::matches` gives is such a part of the text that you passed. The matches come to an end: each match or error leaves less to search."
+
+[[proved]]
+functions = ["utf16::Regex::find_at", "utf16::Regex::match_at"]
+says = "In `utf16`, `find_at` and `match_at` never raise the number of steps that you pass."

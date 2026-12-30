@@ -1,0 +1,23 @@
+schema = 1
+archive = "9baba48e5e94f944e8c87357a9189de209b549dd3c729c51876679718b110a8f"
+summary = "Every function of garter 0.1.1 returns exactly what the crate's definition of LEB128 says, for every input, and by it a number that was written reads back as the same number. No proof limits what the functions do besides, such as reaching a file."
+not-proved = [
+  "That the definition says what the standards of WebAssembly and DWARF say. It is in `specs/Leb128.antt`, and the proofs are only as good as it is.",
+  "How long a call takes.",
+]
+
+[[proved]]
+functions = ["write_u64"]
+says = "`write_u64` adds the bytes of the number to the end of yours. Each has seven bits of the number, the lowest first, and every byte but the last has its high bit set."
+
+[[proved]]
+functions = ["read_u64"]
+says = "`read_u64` returns the number at the start of the bytes, and how many bytes it has. A number may have more bytes than it needs, up to ten. What follows it makes no difference."
+
+[[proved]]
+functions = ["read_u64"]
+says = "If there are fewer than ten bytes and they end before the number does, `read_u64` returns `CutOff`. If the number goes on after ten bytes, or does not fit in a `u64`, it returns `TooLong`."
+
+[[proved]]
+functions = ["write_u64", "read_u64"]
+says = "The definitions of writing and reading fit together: the bytes written for a number read as that number, whatever follows them. No fewer bytes read as it."

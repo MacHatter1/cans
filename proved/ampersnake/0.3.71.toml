@@ -1,0 +1,9 @@
+schema = 1
+archive = "9d20ea708c8ee4889fff9df632d6a9104aed7a8ac33fd94c09f9243e01c1b930"
+summary = "Every function of ampersnake 0.3.71 ends and never panics, whatever it is given. That it escapes text and reads character references as the HTML Standard says is tested, not proved."
+not-proved = [
+  "That escaped text is safe to put into a page. A mistake that left a `<` as it is would break no proof.",
+  "That `unescape_text` gives back what `escape_text` was given.",
+  "That a reference such as `&eacute;` stands for the right character, and that the longest name counts.",
+  "How long a call takes.",
+]

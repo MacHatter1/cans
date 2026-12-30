@@ -1,0 +1,18 @@
+schema = 1
+archive = "94dafc8d2b0f7d7441bdc74456592e73c8c4d277173b7e7807ce03126a6e6cb1"
+summary = "Every function of unicoil 0.4.69 ends and never panics, whatever it is given. That its answers are those of Unicode is tested, not proved."
+not-proved = [
+  "That a property, a mapping or a decomposition is the one that Unicode gives the character. A wrong entry in a table would break no proof.",
+  "That `compose` joins two characters to the right one.",
+  "That `nfc`, `nfd`, `nfkc` and `nfkd` write the forms of the standard, and that `is_nfc` and the others like it tell them.",
+  "That `to_uppercase`, `to_lowercase` and `fold_case` change a text as the standard says.",
+  "How much longer than the given text a result can be.",
+]
+
+[[proved]]
+functions = ["CaseMapping::as_slice"]
+says = "A character's uppercase, lowercase, titlecase or folded form is a `CaseMapping`. `as_slice` gives its characters: never none, and never more than three."
+
+[[proved]]
+functions = ["Decomposition::as_slice"]
+says = "What a character is decomposed into is a `Decomposition`. `as_slice` gives its characters: never none, and never more than 18."

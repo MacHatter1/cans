@@ -1,0 +1,20 @@
+schema = 1
+archive = "ff4a91c903058bf1d7178c6732311c67de2fbe955a4fe40edc1912e991784e6c"
+summary = "Every function of squiggle 0.5.273 ends and never panics, and a loop over what it reads ends too. That it reads paths, points, lengths and transforms as the SVG standard says is tested, not proved."
+not-proved = [
+  "Which items the readers give, that their numbers are those of the text, and that a mistake in it is found and is the last item.",
+  "That arcs, curves, matrices and the fitting of a box are worked out rightly.",
+  "That no number of a `Point`, a `Matrix` or an `Arc` is infinite or a NaN.",
+  "That path data written by a `PathWriter` reads back as the same steps.",
+]
+
+[[proved]]
+functions = [
+  "<Segments as Iterator>::next",
+  "<Steps as Iterator>::next",
+  "<Points as Iterator>::next",
+  "<Numbers as Iterator>::next",
+  "<Lengths as Iterator>::next",
+  "<Transforms as Iterator>::next",
+]
+says = "The six readers, `Segments`, `Steps`, `Points`, `Numbers`, `Lengths` and `Transforms`, come to an end: each item that they give leaves less of the text to read."

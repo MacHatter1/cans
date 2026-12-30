@@ -1,0 +1,14 @@
+schema = 1
+archive = "850b0f3fcbd09b6549906ac14d4694a32896f5d062d271381c9d725c4e861051"
+summary = "Every function of diamondback 0.7.185 but the one that writes an error as text ends and never panics. That it reads JavaScript as the ECMAScript standard says is tested, not proved."
+not-proved = [
+  "Which sources are accepted, and what tree they give. A mistake that read `a - b - c` as `a - (b - c)` would break no proof.",
+  "Which nodes `Nodes` and `Walk` give, that they leave none out, and that they give them in the order of the source.",
+  "That a `Span` is the place of its node in the source.",
+  "That an error names the right reason and place.",
+  "That the limits hold, such as `MAX_DEPTH`.",
+]
+
+[[proved]]
+functions = ["<Nodes as Iterator>::next", "<Walk as Iterator>::next"]
+says = "`Nodes`, a list of nodes, and `Walk`, the way through all nodes below one, come to an end: each node or step that they give leaves fewer to come."

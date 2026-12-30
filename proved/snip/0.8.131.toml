@@ -1,0 +1,18 @@
+schema = 1
+archive = "5b123444382691b4b84586c33607f34edc4fcd1b2e242f68d4cfed947b907641"
+summary = "Every function of snip 0.8.131 ends and never panics, whatever it is given. That it reads and writes CSS as the CSS Syntax standard says is tested, not proved."
+not-proved = [
+  "Which tokens, rules and declarations a text has. A mistake that dropped a rule would break no proof.",
+  "Which things the walks give, that they leave none out, and that they give them in order.",
+  "What `not_valid` changes: that the same text is then read as a rule.",
+  "That what a `Writer` writes is read back as the same tokens, and that `escape_ident` and `escape_string` escape all that they must.",
+  "Anything about the results of the other public functions, such as `Number::value`, `nth`, `unicode_ranges`, `charset` and `Lines::position`.",
+]
+
+[[proved]]
+functions = ["<Tokens as Iterator>::next", "<Parts as Iterator>::next", "<Problems as Iterator>::next"]
+says = "`Tokens`, `Parts` and `Problems` come to an end: each token, component value or problem that they give leaves less of the text to look at."
+
+[[proved]]
+functions = ["<Items as Iterator>::next", "Items::not_valid"]
+says = "`Items`, the walk over rules and declarations, comes to an end: each thing that it gives leaves less to read. Calling `not_valid` never leaves it more to read."

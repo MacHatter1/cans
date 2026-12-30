@@ -31,6 +31,7 @@ repository. Once it is merged by the community, the crate is available in the re
 |---|---|
 | `cans/` | an entry for each can, `NAME.toml` |
 | `recipes/` | the packaging of a version whose author keeps none in the repository, `NAME/VERSION.toml` |
+| `proved/` | in plain words, what is proved of a version and what is not, `NAME/VERSION.toml`, for the crate's page |
 | `schema/` | the format of an entry, for editors |
 | `uses.json` | the category of each crate, for the list on rattlerack.com |
 
