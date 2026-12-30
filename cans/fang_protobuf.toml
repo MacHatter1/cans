@@ -1,0 +1,12 @@
+schema = 1
+owner = "hvckfy"
+owner-id = 174900658
+bot = false
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/hvckfy/Rattle-Fang"
+folder = "packages/fang-protobuf"
+commit = "e3208adf799efaafacedc46cbd19f555db5da46f"
+sha256 = "5c92f9b8f4663d9215e6f252378edc2063f1b53155a964e503b3df43b4e78966"
+recipe = "d9a3e926fa00cd91c470aae625740bd3367b64424df2f50c7286d1e12e152c72"
