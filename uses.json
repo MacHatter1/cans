@@ -26,6 +26,7 @@
   {
     "category": "Queues, storage and services",
     "crates": [
+      "fang_nats",
       "fang_postgres",
       "fang_redis",
       "rattle_queue"
