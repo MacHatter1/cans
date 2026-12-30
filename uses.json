@@ -2,6 +2,7 @@
   {
     "category": "HTTP, URLs and networks",
     "crates": [
+      "fang_grpc",
       "fang",
       "request_line",
       "kera_multipart",
@@ -26,6 +27,8 @@
     "category": "Queues, storage and services",
     "crates": [
       "fang_nats",
+      "fang_postgres",
+      "fang_redis",
       "rattle_queue"
     ]
   },
@@ -38,6 +41,7 @@
   {
     "category": "Data formats",
     "crates": [
+      "fang_protobuf",
       "jaws",
       "vertebra",
       "basilisk",
