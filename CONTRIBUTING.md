@@ -3,8 +3,9 @@
 To have a crate added without preparing it yourself, [fill in the form](https://github.com/rattlerack/cans/issues/new?template=submit-a-crate.yml).
 The rest of this page is about pull requests.
 
-A pull request here changes one file, `cans/NAME.toml`, the entry of the crate NAME, and adds a second one only for a
-version [with a recipe](#add-a-version-with-a-recipe). The source stays in its author's repository. rack's guide [Submit a crate](https://rattlerack.com/docs/how-to/publish-a-can)
+A pull request here changes `cans/NAME.toml`, the entry of the crate NAME. A new crate also gets
+[its category](#give-a-new-crate-its-category) in `uses.json`, and a version [with a recipe](#add-a-version-with-a-recipe) brings that recipe.
+Nothing else changes. The source stays in its author's repository. rack's guide [Submit a crate](https://rattlerack.com/docs/how-to/publish-a-can)
 says how to get a crate ready.
 
 ## Add a version
@@ -21,9 +22,25 @@ says how to get a crate ready.
    ```
 
    `gh api user --jq .id` prints your id. The GitHub username named here becomes the crate's owner.
-4. Open a pull request from your fork of this repository, using its template.
+4. For a new crate, [give it its category](#give-a-new-crate-its-category).
+5. Open a pull request from your fork of this repository, using its template.
 
 Each crate that yours depends on must be published first.
+
+## Give a new crate its category
+
+The list at <https://rattlerack.com/cans> shows each crate in one category, by what it is for. `uses.json` has the categories and the crates
+in each. Whoever adds a crate gives it its category, in the same pull request: put its name on a line of its own, first in the list of the category that
+fits it best.
+
+```json
+      "NAME",
+```
+
+In an empty list the line has no comma. A category without crates is there on purpose, ready for its first one, and the page does not show it.
+
+If you are not sure, leave the line out and say so in the pull request: the maintainer who merges it adds the line. If no category fits, propose one there.
+A new version of a crate changes nothing here.
 
 ## Add a program
 
@@ -48,7 +65,7 @@ A crate whose author wants no packaging files in the repository is added with a 
    its tests.
 4. Add the table from `~/prepared/version.toml` to `cans/NAME.toml`. Its `recipe` is the SHA-256 of the recipe, so prepare again if you change
    that. The entry's `owner` is the author.
-5. Open one pull request with the entry and the recipe.
+5. Open one pull request with the entry, the recipe and, for a new crate, [its category](#give-a-new-crate-its-category).
 
 Every version has a recipe of its own, and a published version's recipe never changes. A crate whose folder has a `rack.toml` of its author's
 takes none.

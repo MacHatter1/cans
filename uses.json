@@ -1,0 +1,114 @@
+[
+  {
+    "category": "HTTP, URLs and networks",
+    "crates": [
+      "request_line",
+      "kera_multipart",
+      "wire",
+      "slither",
+      "copperhead",
+      "crumbs",
+      "larder",
+      "mimic",
+      "canister",
+      "forktongue"
+    ]
+  },
+  {
+    "category": "Dates and times",
+    "crates": [
+      "dataframe_calendar",
+      "almanac"
+    ]
+  },
+  {
+    "category": "Queues, storage and services",
+    "crates": [
+      "rattle_queue"
+    ]
+  },
+  {
+    "category": "Proofs and solvers",
+    "crates": [
+      "unsatcert"
+    ]
+  },
+  {
+    "category": "Data formats",
+    "crates": [
+      "jaws",
+      "vertebra",
+      "basilisk",
+      "hexbite",
+      "garter",
+      "tincan"
+    ]
+  },
+  {
+    "category": "HTML, CSS and JavaScript",
+    "crates": [
+      "hatch",
+      "nest",
+      "ampersnake",
+      "snip",
+      "forage",
+      "diamondback",
+      "muzzle"
+    ]
+  },
+  {
+    "category": "Text and patterns",
+    "crates": [
+      "strike",
+      "unicoil",
+      "kink"
+    ]
+  },
+  {
+    "category": "Hashes, checksums and cryptography",
+    "crates": [
+      "shed",
+      "tinseal",
+      "buzztail"
+    ]
+  },
+  {
+    "category": "Numbers and mathematics",
+    "crates": [
+      "mathcan"
+    ]
+  },
+  {
+    "category": "Graphics",
+    "crates": [
+      "scrawl",
+      "squiggle",
+      "coral"
+    ]
+  },
+  {
+    "category": "Money",
+    "crates": [
+    ]
+  },
+  {
+    "category": "Games, physics and engineering",
+    "crates": [
+    ]
+  },
+  {
+    "category": "Data structures",
+    "crates": [
+    ]
+  },
+  {
+    "category": "Terminals and command lines",
+    "crates": [
+    ]
+  },
+  {
+    "category": "Blockchains",
+    "crates": [
+    ]
+  }
+]
