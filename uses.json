@@ -25,6 +25,7 @@
   {
     "category": "Queues, storage and services",
     "crates": [
+      "fang_postgres",
       "rattle_queue"
     ]
   },
