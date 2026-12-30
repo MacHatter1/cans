@@ -37,6 +37,7 @@
   {
     "category": "Data formats",
     "crates": [
+      "fang_protobuf",
       "jaws",
       "vertebra",
       "basilisk",
