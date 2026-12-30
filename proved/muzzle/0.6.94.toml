@@ -1,0 +1,14 @@
+schema = 1
+archive = "63093030f47fa558d86460c52721619b7cd3334ffd3803c95939c0fcaf18ace2"
+summary = "Every function of muzzle 0.6.94 ends and never panics, whatever it is given. That it blocks and allows what the Content Security Policy standard says is tested, not proved."
+not-proved = [
+  "What is blocked and what is allowed. A mistake that let a blocked script run would break no proof.",
+  "How a policy is read from a header or a `meta` element, and which directives and words it then has.",
+  "Which words `Values` gives, and in which order.",
+  "That a `Violation` names the right policy and directive.",
+  "How long a question takes, and how much memory a policy needs.",
+]
+
+[[proved]]
+functions = ["<Values as Iterator>::next"]
+says = "`Values`, which `Directive::values` returns, comes to an end: each word that it gives leaves fewer to come."

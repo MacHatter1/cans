@@ -1,0 +1,38 @@
+schema = 1
+archive = "0a256edf336adc9fcd74748685bd3e6bfe67289a30ed5fd9dd1b9028dae63489"
+summary = "Every function of basilisk 0.8.150 but the one that writes an error as text ends and never panics, and encoding and decoding, whole or in pieces, give exactly what the crate's definition of base64 says. That this definition is the one in the standards is tested on examples, not proved."
+not-proved = [
+  "That the crate's definition says what the two standards say, RFC 4648 and the WHATWG's Infra Standard. It is in `specs/Base64.antt`, and the proofs are only as good as it is.",
+  "That `STANDARD`, `STANDARD_NO_PAD`, `URL_SAFE` and `URL_SAFE_NO_PAD` are the encodings that their names say.",
+  "Which error a call returns, and the position that it names.",
+  "That a `Decoder` finds a mistake in the piece that has it, and not only at `finish`. Nor that every later call then returns the same error.",
+  "How long a call takes, and that its time tells nothing about the data.",
+]
+
+[[proved]]
+functions = ["Encoding::encode", "Encoding::encode_into"]
+says = "`encode` returns the text that the definition gives for the bytes: four characters for every three bytes, in the alphabet of the `Encoding`, with `=` to fill the last group if it is padded. `encode_into` adds the same text to the end of yours."
+
+[[proved]]
+functions = ["Encoding::decode"]
+says = "`decode` returns the bytes that a text stands for by the definition, and an error if it stands for none. Whitespace, padding that is missing or not wanted, and unused bits that are set are all errors."
+
+[[proved]]
+functions = ["Encoding::encode", "Encoding::decode"]
+says = "The definitions of encoding and decoding fit together: decoding the text of some bytes gives the same bytes, and no other text gives them in the same encoding."
+
+[[proved]]
+functions = ["decode_forgiving"]
+says = "`decode_forgiving` returns the bytes that a text stands for by the crate's definition of the web's \"forgiving-base64 decode\", and an error if it stands for none. It reads the standard alphabet, skips ASCII whitespace, takes a text with its full padding or with none, and drops unused bits."
+
+[[proved]]
+functions = ["Encoder::new", "Encoder::push", "Encoder::finish"]
+says = "An `Encoder` takes the bytes in pieces, cut anywhere. From `new` to `finish` it adds to your text exactly what the definition gives for all the bytes together."
+
+[[proved]]
+functions = ["Decoder::new", "Decoder::push", "Decoder::finish"]
+says = "A `Decoder` takes the text in pieces, cut anywhere. If no call fails, the bytes that it adds from `new` to `finish` are those that the whole text stands for. If a `push` or `finish` fails, the whole text stands for none, whatever would follow."
+
+[[proved]]
+functions = ["Decoder::push", "Decoder::finish"]
+says = "A `push` or `finish` that fails leaves your bytes as they were before that call. What earlier calls added is still there, and is no result. After a `push` that failed, `finish` fails too."

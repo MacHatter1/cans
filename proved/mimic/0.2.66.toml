@@ -1,0 +1,34 @@
+schema = 1
+archive = "d5ca2063d5d03678ce6ef1762a0042bfa3ea5f3cb9c5f08bcce9e101c0ec77b5"
+summary = "Every function of mimic 0.2.66 but the one that writes an error as text ends and never panics, and reading a MIME type gives exactly what the crate's definition of reading says. That this definition is the one in the WHATWG's standard is tested on examples, not proved."
+not-proved = [
+  "That the crate's definition of reading says what the MIME Sniffing Standard says. It is in `specs/Mime.antt`, and the proofs are only as good as it is.",
+  "Which text `to_bytes` writes, such as when a value is put in quotes. Proved is only that the text reads back.",
+  "What `new`, `set_parameter` and `remove_parameter` do to a type, and that a `set_parameter` that fails changes nothing.",
+  "That `kind`, `subtype`, `parameter` and `parameters` give the right parts.",
+  "That `is_json`, `is_xml`, `is_html` and `is_javascript` answer rightly.",
+]
+
+[[proved]]
+functions = ["MimeType::parse"]
+says = "`MimeType::parse` returns what the definition gives for the text: the type and subtype in lowercase and the parameters in order, or the error `InvalidType` or `InvalidSubtype`. It skips a parameter that has no name or no `=`, one with a character that is not allowed, and one with an empty value without quotes. It also skips one whose name came before, and all after the first 1,000."
+
+[[proved]]
+functions = ["MimeType::to_bytes"]
+says = "By the definition of reading, the text that `to_bytes` writes gives the same type and subtype, and the same parameters in the same order. This holds for every `MimeType`, including one that you changed."
+
+[[proved]]
+functions = ["MimeType::essence"]
+says = "A `MimeType` always holds a type and a subtype that are HTTP tokens in lowercase, and `essence` returns them with a slash between."
+
+[[proved]]
+functions = ["MimeType::essence", "MimeType::to_bytes"]
+says = "A `MimeType` never holds more than 1,000 parameters, or two of the same name. Their names are tokens in lowercase, and no value has an ASCII control character other than the tab."
+
+[[proved]]
+functions = ["is_token"]
+says = "`is_token` is true for ASCII letters and digits and for 15 marks, such as `!`, `+` and `-`, and false for every other byte."
+
+[[proved]]
+functions = ["<Parameters as Iterator>::next"]
+says = "`Parameters`, which `parameters` returns, comes to an end: each parameter that it gives leaves fewer to come."

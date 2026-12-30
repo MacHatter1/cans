@@ -5,7 +5,7 @@ The rest of this page is about pull requests.
 
 A pull request here changes `cans/NAME.toml`, the entry of the crate NAME. A new crate also gets
 [its category](#give-a-new-crate-its-category) in `uses.json`, and a version [with a recipe](#add-a-version-with-a-recipe) brings that recipe.
-Nothing else changes. The source stays in its author's repository. rack's guide [Submit a crate](https://rattlerack.com/docs/how-to/publish-a-can)
+What is [proved of a version](#what-is-proved-of-a-version) has a file of its own. Nothing else changes. The source stays in its author's repository. rack's guide [Submit a crate](https://rattlerack.com/docs/how-to/publish-a-can)
 says how to get a crate ready.
 
 ## Add a version
@@ -69,6 +69,46 @@ A crate whose author wants no packaging files in the repository is added with a 
 
 Every version has a recipe of its own, and a published version's recipe never changes. A crate whose folder has a `rack.toml` of its author's
 takes none.
+
+## What is proved of a version
+
+A crate's page on rattlerack.com can have a part "What is proved". It says in plain words what the proofs of that version show and, just as
+plainly, what they do not. A proof shows what its contract says and nothing else: a function can be proved to end for every input, and still
+give a wrong result.
+
+The words are in `proved/NAME/VERSION.toml`, one file for each version:
+
+```toml
+schema = 1
+archive = "…"
+summary = "Every function of example 1.2.0 ends and never panics. That its results are right is tested, not proved."
+not-proved = ["That `parse` reads a date as the standard says."]
+
+[[proved]]
+functions = ["Date::day"]
+says = "The day of a `Date` is from 1 to 31."
+```
+
+| Field | Says |
+|---|---|
+| `archive` | the version's `sha256` from `cans/NAME.toml`, so that the words belong to that source and to no other |
+| `summary` | what is proved and what is not, in a sentence or two |
+| `not-proved` | what a reader could take for proved, and is not |
+| `[[proved]]` | what the contracts of the public functions named in `functions` mean for whoever calls them |
+| `[author]` | for a crate by another author: the day on which they agreed, where their answer can be read, and what they add |
+
+**Who writes it.** Someone from the community reads the contracts of that version and puts them in words, and a second person holds each
+sentence to the source. The README is not taken as a source. The page adds what can be read off the source by itself, such as whether every
+function is proved to end and whether there is `unsafe` code, and on which systems the proofs were checked.
+
+**The author decides.** What is written about your crate is shown only after you have read it and agreed. You can have it changed, or add
+words of your own, which stand under your name. Until you agree there is no file here, and the crate's page does not mention it.
+If you change your mind, say so in an issue, and it is changed or taken away.
+
+**A new version** starts without the file, since what was true of the last one may not be true of it. The older version's page keeps its own.
+If the contracts and what is said of them stay the same, your agreement holds for the new version too. If anything in it changes, you are asked again.
+
+A yanked version keeps its file. The page of a revoked version does not show it.
 
 ## Withdraw a version, or hand the crate over
 

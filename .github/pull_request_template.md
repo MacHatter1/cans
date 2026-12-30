@@ -1,4 +1,4 @@
-<!-- One crate in each pull request: add or change cans/NAME.toml, and no other file but uses.json, for the category of a new crate, and the version's recipe, recipes/NAME/VERSION.toml, if it has one. -->
+<!-- One crate in each pull request: add or change cans/NAME.toml, and no other file but uses.json, for the category of a new crate, the version's recipe, recipes/NAME/VERSION.toml, if it has one, and what is proved of the version, proved/NAME/VERSION.toml, if its author has agreed to it. -->
 
 **What this does**: <!-- a new crate, a new version, a withdrawn version, or another owner -->
 

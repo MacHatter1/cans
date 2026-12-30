@@ -1,0 +1,10 @@
+schema = 1
+archive = "e64c7e614bb5ff1fcc858a7d16b78dfc2aab9362ca871ddd22d2c102ef97c157"
+summary = "Every function of mathcan 0.4.47 but those that write a value as text ends and never panics, whatever it is given. That the results are right is tested, not proved."
+not-proved = [
+  "That any result is right, such as a sum, a product, a quotient or a power of integers. A mistake in the arithmetic would break no proof.",
+  "That `fsum`, `hypot`, `ldexp` and the functions for 16-bit floats round as they say.",
+  "That `from_text` and `to_text` read and write the right number.",
+  "That integers stay within `MAX_BITS`, and which error a call returns.",
+  "How long a call takes. It ends, but with large integers it can take very long.",
+]

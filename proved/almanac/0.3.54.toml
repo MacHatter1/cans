@@ -1,0 +1,34 @@
+schema = 1
+archive = "17d888b49b35cf32802d846e9c94392ea937589c8a1b9f55462a76831cd3d583"
+summary = "Every function of almanac 0.3.54 ends and never panics, but for writing a value as text with `Debug` or `Display`. The parts of a date and a time, such as the day and the hour, always lie in a fixed range. That they are the right ones is tested, not proved."
+not-proved = [
+  "That a date or a time has the parts that it was made from. A `Date::new` that gave 1 January 1970 for everything would break no proof.",
+  "That a result is the right one: the date of a day number, the day of the week, the length of a month, or the moment that a clock shows. A mistake that made every date a day late would break no proof.",
+  "That a wrong date is refused, such as 30 February or the month 13, and that `Date::new` takes the 29th, 30th and 31st in the months that have them.",
+  "Which texts the `parse_` functions take and what they read in them, what the `to_` functions write, and that reading a written text gives the same value.",
+  "Anything about the results of the other public functions, such as `is_leap_year`, `Time::new`, `Offset::minutes`, `Moment::checked_add` and `Moment::duration_since`.",
+]
+
+[[proved]]
+functions = ["Month::from_number"]
+says = "`Month::from_number` gives a month, and no error, for every number from 1 to 12."
+
+[[proved]]
+functions = ["Date::new"]
+says = "`Date::new` gives a date, and no error, for every year from -999,999 to 999,999, every month, and every day from 1 to 28."
+
+[[proved]]
+functions = ["Date::from_day_number"]
+says = "`Date::from_day_number` gives a date, and no error, for every number from -365,961,662 to 364,522,971."
+
+[[proved]]
+functions = ["Date::year", "Date::day", "Month::number", "Month::days", "Weekday::days_from_monday", "Weekday::days_from_sunday"]
+says = "The year of a `Date` is from -999,999 to 999,999, and its day from 1 to 31. `Month::number` is from 1 to 12, and `Month::days` from 28 to 31. `Weekday::days_from_monday` and `days_from_sunday` are from 0 to 6."
+
+[[proved]]
+functions = ["Time::hour", "Time::minute", "Time::second", "Time::nanosecond", "Moment::nanosecond"]
+says = "The hour of a `Time` is from 0 to 23, and its minute and second from 0 to 59. The nanosecond of a `Time` or a `Moment` is from 0 to 999,999,999."
+
+[[proved]]
+functions = ["Date::day_number", "Moment::unix_seconds"]
+says = "`Date::day_number` is from -400,000,000 to 400,000,000, and `Moment::unix_seconds` from -40,000,000,000,000 to 40,000,000,000,000. Both ranges are wider than the dates need."

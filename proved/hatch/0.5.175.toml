@@ -1,0 +1,9 @@
+schema = 1
+archive = "55f813dd9d765a71f1469cf03628f007220309c3c0f2122844e951b8e93e7f9c"
+summary = "Every function of hatch 0.5.175 ends and never panics, whatever it is given. That it reads and writes HTML as the HTML Standard says is tested, not proved."
+not-proved = [
+  "That the tree is the one that a browser would make of the same HTML. A mistake that lost an element would break no proof.",
+  "That HTML which comes in pieces gives the same tree as the whole.",
+  "That the limits hold, such as `MAX_OPEN` and `MAX_ATTRIBUTES`, and that a refused document leaves nothing in the store.",
+  "What `write` gives. Even by design it may be read back as another tree, and it makes no HTML safe.",
+]

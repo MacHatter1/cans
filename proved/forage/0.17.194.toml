@@ -1,0 +1,14 @@
+schema = 1
+archive = "c1b40e43db968a5843462b3f7b235cf012049270a80dc654d6a39ab217cf91de"
+summary = "Every function of forage 0.17.194 ends and never panics, whatever it is given. That a selector matches the elements that the Selectors standard says is tested, not proved."
+not-proved = [
+  "Which elements a selector matches. A mistake that found the wrong element would break no proof.",
+  "How a text is read as selectors, which texts are refused, and the place that an error names.",
+  "Which selectors `Iter` gives, and in which order.",
+  "What a selector weighs (`Selector::specificity`), and that a selector written as text reads back as the same one.",
+  "That a `Finder` stops at the number of steps that you set.",
+]
+
+[[proved]]
+functions = ["<Iter as Iterator>::next"]
+says = "`Iter`, which `Selectors::iter` returns, comes to an end: each selector that it gives leaves fewer to come."

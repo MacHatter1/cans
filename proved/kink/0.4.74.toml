@@ -1,0 +1,18 @@
+schema = 1
+archive = "e288a5c0c9fcbce0b329e779689d145fb63cf20d0cbdc795db1bef956240c7b6"
+summary = "Every function of kink 0.4.74 ends and never panics, whatever it is given. That it cuts text where Unicode's standards say is tested, not proved."
+not-proved = [
+  "Where a text is cut. A mistake that split a letter from its accent would break no proof.",
+  "That the pieces of `Clusters` and `Words` give the whole text when they are put together, and that each comes with the place where it starts.",
+  "That going through `Clusters` from the end gives the same pieces as from the start.",
+  "Which answers `breaks_before` gives after the first, and all that `line_breaks` and `LineRules::breaks` give.",
+  "That a `ClusterBreaker`, which takes one character at a time, agrees with `clusters`.",
+]
+
+[[proved]]
+functions = ["<Clusters as Iterator>::next", "<Clusters as DoubleEndedIterator>::next_back", "<Words as Iterator>::next"]
+says = "`Clusters` and `Words` come to an end: each piece that they give leaves less of the text. For `Clusters` this holds from both ends."
+
+[[proved]]
+functions = ["breaks_before"]
+says = "`breaks_before` gives one answer for each character of the text. For the first character the answer is `None`: no line ends before it."

@@ -1,0 +1,12 @@
+schema = 1
+archive = "d4b739ae1230aebd6cde9d45d8502193817dee1067a62c875a1703337f3c84a0"
+summary = "`checksum` of buzztail 0.5.37 ends and never panics, and returns exactly what the crate's definition of CRC-32 says, for every input. That this definition is the CRC-32 of zlib, PNG and Ethernet is tested on examples, not proved."
+not-proved = [
+  "That the crate's definition is the CRC-32 that you want. It is a few lines, in `specs/Crc32.antt`, and the proof is only as good as it is.",
+  "That changed data has another checksum. Some has the same, and a CRC does not protect against a change made on purpose.",
+  "How long a call takes.",
+]
+
+[[proved]]
+functions = ["checksum"]
+says = "`checksum` returns the CRC-32 of the bytes, as the definition works it out bit by bit. The polynomial is `0xedb88320`. The value starts at `0xffffffff`, and is XORed with `0xffffffff` at the end."
