@@ -1,0 +1,8 @@
+schema = 1
+name = "sse"
+kind = "lib"
+version = "0.1.0"
+toolchain = "0.33.440"
+description = "Server-sent events, read in pieces as they arrive and written, with limits on memory"
+homepage = "https://github.com/mehdignu/rattle-sse"
+license = "MIT"
