@@ -19,6 +19,10 @@
       "type": "integer",
       "minimum": 1
     },
+    "bot": {
+      "description": "Whether the registry brings the crate's new releases by itself, where a recipe packages its newest version: true unless this says false.",
+      "type": "boolean"
+    },
     "version": {
       "description": "One [[version]] table for each version, the newest last.",
       "type": "array",
@@ -28,6 +32,7 @@
         "additionalProperties": false,
         "required": ["version", "repository", "folder", "commit", "sha256"],
         "not": { "required": ["yanked", "revoked"] },
+        "dependentRequired": { "foreign": ["recipe"], "libraries": ["recipe"] },
         "properties": {
           "version": {
             "description": "MAJOR.MINOR.PATCH, as rack.toml has it.",
@@ -55,9 +60,53 @@
             "pattern": "^[0-9a-f]{64}$"
           },
           "recipe": {
-            "description": "The SHA-256 of recipes/NAME/VERSION.toml, for a version whose author keeps no packaging files.",
+            "description": "The SHA-256 of recipes/NAME/VERSION.toml, or of the list of it and its build script, for a version whose author keeps no packaging files.",
             "type": "string",
             "pattern": "^[0-9a-f]{64}$"
+          },
+          "foreign": {
+            "description": "The cans below it that call C, in the order of the alphabet, for a version with a recipe. rack can prepare writes it.",
+            "type": "array",
+            "items": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$" },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "packages": {
+            "description": "The packages of Ubuntu 24.04 that a build of it needs and rack does not, in the order of the alphabet, such as libssl-dev.",
+            "type": "array",
+            "items": { "type": "string", "pattern": "^[a-z0-9][a-z0-9+.-]+$" },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "libraries": {
+            "description": "The libraries of the toolchain that each crate of the package is given, as rack can prepare --recipe writes them: NAME for the crate itself, NAME.tests for its tests alone, NAME.build for its build script.",
+            "type": "object",
+            "minProperties": 1,
+            "additionalProperties": false,
+            "patternProperties": {
+              "^[a-z]([a-z0-9_]*[a-z0-9])?(\\.tests)?$": {
+                "description": "In the order of the alphabet.",
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": { "enum": ["access", "alloc", "arena", "bump", "global", "heap", "os", "process"] }
+              },
+              "^[a-z]([a-z0-9_]*[a-z0-9])?\\.build$": {
+                "description": "In the order of the alphabet. A build script always has process, so that is not named.",
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": { "enum": ["access", "alloc", "arena", "bump", "global", "heap", "os"] }
+              }
+            }
+          },
+          "licences-left-out": {
+            "description": "The author's licence files that are no known text and that the can is right without, by their paths from the repository's root. rack can prepare --leave-out writes it.",
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 },
+            "minItems": 1,
+            "maxItems": 32,
+            "uniqueItems": true
           },
           "yanked": {
             "description": "Why new projects should not select this version.",
