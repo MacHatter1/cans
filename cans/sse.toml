@@ -1,0 +1,12 @@
+schema = 1
+owner = "mehdignu"
+owner-id = 5521531
+bot = false
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/mehdignu/rattle-sse"
+folder = "sse"
+commit = "8bb58b2bae43249263b87e42e0cb370fed5e339f"
+sha256 = "a23bdfc695db8adc9e27dc3bf0fb34bc06290746fa98dc7d6b295dc3540096fa"
+recipe = "505c1cb0eb1a2265bc4c99f09801d2d00f6802f22517adad50f51b362f92bfa6"

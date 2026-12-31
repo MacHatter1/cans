@@ -14,7 +14,8 @@
       "larder",
       "mimic",
       "canister",
-      "forktongue"
+      "forktongue",
+      "sse"
     ]
   },
   {
