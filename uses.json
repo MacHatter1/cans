@@ -42,6 +42,7 @@
   {
     "category": "Data formats",
     "crates": [
+      "stack_base64",
       "fang_protobuf",
       "jaws",
       "vertebra",
