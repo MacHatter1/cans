@@ -2,6 +2,7 @@
   {
     "category": "HTTP, URLs and networks",
     "crates": [
+      "flint_transport",
       "fang_grpc",
       "fang",
       "request_line",
@@ -53,6 +54,24 @@
   {
     "category": "HTML, CSS and JavaScript",
     "crates": [
+      "flint_automation",
+      "flint_css",
+      "flint_font",
+      "flint_html",
+      "flint_js",
+      "flint_js_bytecode",
+      "flint_js_compiler",
+      "flint_layout",
+      "flint_paint",
+      "flint_policy",
+      "flint_session",
+      "flint_webapi",
+      "flint_wire",
+      "js_bigint",
+      "js_date",
+      "js_math",
+      "js_number",
+      "js_string",
       "hatch",
       "nest",
       "ampersnake",
@@ -81,6 +100,7 @@
   {
     "category": "Numbers and mathematics",
     "crates": [
+      "seeded_random",
       "mathcan"
     ]
   },

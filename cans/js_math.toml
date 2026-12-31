@@ -1,0 +1,10 @@
+schema = 1
+owner = "jowharshamshiri"
+owner-id = 8168645
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/jowharshamshiri/flint"
+folder = "crates/js/math"
+commit = "6a7bb766e3f4d9f88eb368d1f3a375378f66936a"
+sha256 = "9d662816b82e15e78d092bbd89624b4bbd8de6a1202cb43c09f18b58d3d684e1"

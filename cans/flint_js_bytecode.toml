@@ -1,0 +1,10 @@
+schema = 1
+owner = "jowharshamshiri"
+owner-id = 8168645
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/jowharshamshiri/flint"
+folder = "crates/js/bytecode"
+commit = "6a7bb766e3f4d9f88eb368d1f3a375378f66936a"
+sha256 = "3d1d09ada2d82883471359cf28f946269d9ea8bb3e05ccef66d6aa6f544b8fa9"
