@@ -1,0 +1,10 @@
+schema = 1
+owner = "jowharshamshiri"
+owner-id = 8168645
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/jowharshamshiri/fetch"
+folder = "."
+commit = "dea0b30d23d787b3f6897bd547f2c6bfb3ee63d2"
+sha256 = "518df3c12d3d2383aaba618cac9f8f85e37d2242c839e25cbdb8b24b52e699de"

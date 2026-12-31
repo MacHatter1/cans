@@ -116,5 +116,11 @@
     "category": "Blockchains",
     "crates": [
     ]
+  },
+  {
+    "category": "Build scripts",
+    "crates": [
+      "fetch"
+    ]
   }
 ]
