@@ -1,0 +1,27 @@
+schema = 1
+archive = "2cc6a4bcb770c47441d44396064575e8912423f1a3df9f364cfb1e4c141a3e2e"
+summary = "Every function of jaws 0.4.395 but the one that writes an error as text ends and never panics, and a JSON string by itself is read and written as the crate's definition says. That all other JSON is read and written rightly is tested, not proved."
+not-proved = [
+  "That an array, an object, a number, `true`, `false` or `null` is read rightly, or a string inside an array or object. A mistake that swapped two members would break no proof.",
+  "That a text which is no JSON is refused, and with the right error.",
+  "That the definition of a JSON string says what the standard says (RFC 8259, section 7). It is in `specs/Strings.antt`, and the proofs are only as good as it is.",
+  "That what a `Writer` finishes is JSON.",
+  "That `as_str` gives nothing for a value that is no string, and anything about the results of the other functions of `Value`, such as `get` and `as_f64`.",
+  "That the limits `max_depth` and `max_values` hold, and that a name which repeats is refused.",
+]
+
+[[proved]]
+functions = ["parse", "Options::parse", "Options::new"]
+says = "`parse` reads every text in UTF-8 that is one JSON string, with nothing around it. The document's first value is then that string, with its escapes read. `Options::parse` does the same unless `max_values` is 0. `Options::new` sets it above 0."
+
+[[proved]]
+functions = ["Document::root", "Value::as_str"]
+says = "`Document::root` returns the document's first value. For a value that is a string, `Value::as_str` returns the text that the document holds for it."
+
+[[proved]]
+functions = ["quote"]
+says = "What `quote` writes is one JSON string by the crate's definition, and its text is the text given."
+
+[[proved]]
+functions = ["<Elements as Iterator>::next", "<Members as Iterator>::next"]
+says = "`Elements` and `Members`, the walks over an array and an object, come to an end: each element or member that they give leaves fewer to come."

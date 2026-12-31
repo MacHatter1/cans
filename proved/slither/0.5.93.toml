@@ -1,0 +1,10 @@
+schema = 1
+archive = "611771a3d04b06335fbf21caaf6af846f5ad18714488ba5c2a71cb96d31e8d12"
+summary = "Every function of slither 0.5.93 ends and never panics, whatever it is given. That it reads, joins, changes and writes URLs as the WHATWG's URL Standard says is tested, not proved."
+not-proved = [
+  "What a text is read as. A mistake that took the wrong host from a URL would break no proof.",
+  "That a URL which is written reads back as the same URL.",
+  "That a change does what it should, and that a refused one leaves the URL as it was.",
+  "Which URLs have the same origin.",
+  "That `percent::decode` undoes `percent::encode`, and that `form::parse` undoes `form::write`.",
+]

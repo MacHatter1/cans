@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Submit a crate by a pull request
+    url: https://rattlerack.com/docs/how-to/publish-a-can
+    about: The faster way. Prepare the crate with rack, and open the pull request yourself.

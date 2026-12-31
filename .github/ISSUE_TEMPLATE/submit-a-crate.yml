@@ -1,0 +1,122 @@
+name: Submit a crate
+description: Ask for a Rattle library or program to be added to the RattleRack registry.
+title: "Submit a crate: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        With this form you can have a Rattle crate added to [RattleRack](https://rattlerack.com/cans) without preparing it yourself. Your repository needs no new files: the packaging can be kept here, as a recipe.
+
+        It's faster to [prepare the crate and open a pull request](https://rattlerack.com/docs/how-to/publish-a-can) yourself.
+  - type: input
+    id: repository
+    attributes:
+      label: Repository
+      description: A public repository on GitHub.
+      placeholder: https://github.com/alice/snakebyte
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Name of the crate
+      description: The name it has in its source. A name in the registry belongs to one crate for good.
+      placeholder: snakebyte
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Library or program
+      options:
+        - Library
+        - Program
+    validations:
+      required: true
+  - type: input
+    id: folder
+    attributes:
+      label: Folder
+      description: Where the crate is in the repository. Leave it empty if it's at the root.
+      placeholder: crates/snakebyte
+  - type: input
+    id: version
+    attributes:
+      label: Version, and its tag or commit
+      description: A version in the registry is three plain numbers, such as 1.0.0.
+      placeholder: 1.0.0, at the tag v1.0.0
+    validations:
+      required: true
+  - type: dropdown
+    id: licence
+    attributes:
+      label: Licence
+      description: Its text has to be in the repository. rack can package crates under the first six today. The others will follow, and we'll tell you in this issue. For the GPL and LGPL, "or later" means that newer versions of the licence apply too, if you say so in your repository.
+      options:
+        - Apache-2.0
+        - MIT
+        - BSD-2-Clause
+        - BSD-3-Clause
+        - ISC
+        - Zlib
+        - GPL-3.0-only
+        - GPL-3.0-or-later
+        - GPL-2.0-only
+        - GPL-2.0-or-later
+        - LGPL-3.0-only
+        - LGPL-3.0-or-later
+        - LGPL-2.1-only
+        - LGPL-2.1-or-later
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: other-licence
+    attributes:
+      label: Which other licence
+      description: Only if you chose Other.
+      placeholder: MPL-2.0
+  - type: textarea
+    id: description
+    attributes:
+      label: What it does
+      description: One or two sentences, for its page on rattlerack.com.
+    validations:
+      required: true
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Other crates it uses
+      description: Name those that it or its tests use, apart from Rattle's own. Each of them has to be in the registry first.
+  - type: dropdown
+    id: author
+    attributes:
+      label: Are you the author?
+      description: A crate is only added when its author agrees.
+      options:
+        - Yes, it's mine
+        - No, but the author agrees
+        - No, and the author hasn't been asked yet
+    validations:
+      required: true
+  - type: dropdown
+    id: later
+    attributes:
+      label: Later versions
+      options:
+        - Add them from the version tags
+        - Add one only when the author asks
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: Such as a link to where the author agreed.
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: Please note
+      options:
+        - label: I know that a published version can be withdrawn, but not deleted, and that the crate's page names its owner's GitHub username.
+          required: true

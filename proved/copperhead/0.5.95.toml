@@ -1,0 +1,42 @@
+schema = 1
+archive = "0f87f0cb3eff035a3ff92c32c61fc61b8a77b9c8376e4b22634d7884b18f39a1"
+summary = "Every function of copperhead 0.5.95 ends and never panics, and a list of headers never holds more than its limit, nor a line break in a value. That headers are found, joined and read as the standards say is tested, not proved."
+not-proved = [
+  "That a header that you add is in the list afterwards, that the others stay, and that a call that fails changes nothing.",
+  "That `first`, `all` and `iter` return what the list holds, that they, `contains` and `joined` find the right headers, and that `sorted` sorts them.",
+  "That `content_length`, `seconds`, `tokens` and `split` read a value rightly. A wrong length would break no proof.",
+  "Which part of the bytes `ByteRange::within` returns, and when it returns `None`. Nor what `parse` and `parse_spaced` read.",
+  "Anything about the results of `is_value` and of the functions of `Method`.",
+]
+
+[[proved]]
+functions = ["Headers::append", "Headers::set", "Headers::combine"]
+says = "A `Headers` never holds a value with a carriage return, a line feed or a NUL, or a name that is no HTTP token, whatever is done to it. So no value can end its line and start another header."
+
+[[proved]]
+functions = ["Headers::size", "Headers::max_size"]
+says = "`size` counts the lengths of all names and values, and 32 for each header. It is never more than the limit of the list, which `max_size` returns."
+
+[[proved]]
+functions = [
+  "Headers::new",
+  "Headers::with_max_size",
+  "Headers::append",
+  "Headers::set",
+  "Headers::combine",
+  "Headers::remove",
+  "Headers::sorted",
+]
+says = "`Headers::new` makes a list with the limit `MAX_SIZE`, which is 65,536, and `with_max_size` one with the limit given. `append`, `set`, `combine` and `remove` leave the limit as it was. The list that `sorted` returns has the same one."
+
+[[proved]]
+functions = ["<Iter as Iterator>::next", "<Values as Iterator>::next"]
+says = "`Iter` and `Values`, which `iter` and `all` return, come to an end: each header or value that they give leaves fewer headers to look at."
+
+[[proved]]
+functions = ["ByteRange::within"]
+says = "If `ByteRange::within` returns two places, the first is not after the last, and both are before the end of the bytes."
+
+[[proved]]
+functions = ["is_name"]
+says = "`is_name` is true for a text of one or more characters that may stand in an HTTP token, and false for any other. By mimic's definition these are ASCII letters, digits and 15 marks, such as `!`, `+` and `-`."

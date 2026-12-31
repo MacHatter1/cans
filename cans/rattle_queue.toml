@@ -1,0 +1,12 @@
+schema = 1
+owner = "MacHatter1"
+owner-id = 87342167
+bot = false
+
+[[version]]
+version = "0.1.0"
+repository = "https://github.com/MacHatter1/rattle-queue"
+folder = "."
+commit = "5460b51c07b0344aad95cbcb600c478eeec267ce"
+sha256 = "3c5c25933221f8f3be183cb1b28f61a46eb34b46c0b471cff1009d2f79a31bf3"
+recipe = "4cf89aa8bc39cd91c22e640f74f63ed751c75ecdbb7556dcb4223bc5d8d70fbd"

@@ -1,0 +1,14 @@
+schema = 1
+archive = "fbb86e87b3475a0ca4f41a13577b92bd9f51c235646af87e14149e7d88ac5a19"
+summary = "Every function of vertebra 0.5.91 ends and never panics, whatever it is given. That it reads XML as the XML 1.0 standard says is tested, not proved."
+not-proved = [
+  "Which documents are accepted, and what tree they give. A mistake that lost an element would break no proof.",
+  "Which nodes, elements or attributes the walks give, that they leave none out, and that they give them in order.",
+  "That the limits hold on the length, the depth and the text that entities expand to.",
+  "That names get the right namespace.",
+  "That an error names the right reason and place.",
+]
+
+[[proved]]
+functions = ["<Nodes as Iterator>::next", "<Children as Iterator>::next", "<Descendants as Iterator>::next", "<Attributes as Iterator>::next"]
+says = "`Nodes`, `Children`, `Descendants` and `Attributes`, the walks over a document, come to an end: each thing that they give leaves less to look at."

@@ -1,0 +1,28 @@
+schema = 1
+archive = "e121ef37f11a68460e1f9d29c652d29fe6d18515181d0277d4ffbcd0a9507f01"
+summary = "Every function of larder 0.4.57 ends and never panics, and what a store holds never costs more than its limit, by the crate's own count. That it stores and serves what the standard for HTTP caches (RFC 9111) allows is tested, not proved."
+not-proved = [
+  "Which responses are stored, how long they are fresh, and which request is served which response. A mistake that served a response under the wrong key, or one that may not be stored, would break no proof.",
+  "Which responses leave when a store is full, and that `clear` and `invalidate` drop what they should.",
+  "That `store` answers `true` just when it has stored the response, and that what comes out of a store is what went in.",
+  "That the limit is one on the memory in use. The count is the crate's own, and the program can take more.",
+  "Anything about the results of the other public functions, such as `Policy::new`, `Policy::age`, `Policy::verdict` and `Policy::freshen`.",
+]
+
+[[proved]]
+functions = ["Store::bytes"]
+says = "What a `Store` holds never costs more than its limit, whatever is done to it. `bytes` gives that cost: the sum of what its responses cost."
+
+[[proved]]
+functions = ["Store::bytes"]
+says = "A stored response costs 256, and the lengths of its key, reason phrase and body. Each header field that is kept with it adds 64 and the lengths of its name and value. Each name of its `Vary` adds 64, its length, and the length of the value that the request had, if it had one. This count is defined in `specs/Costs.antt`."
+
+[[proved]]
+functions = [
+  "Store::new", "Store::limit", "Store::lookup", "Store::store", "Store::freshen", "Store::invalidate", "Store::clear",
+]
+says = "`Store::new` makes a store with exactly the limit given, and `limit` returns it. Nothing done to the store afterwards changes it: `lookup`, `store`, `freshen`, `invalidate` or `clear`."
+
+[[proved]]
+functions = ["Policy::fields"]
+says = "`Policy::fields` returns the header fields that the `Policy` holds, all of them and in their order. Which fields of the response those are is not proved."

@@ -1,0 +1,10 @@
+schema = 1
+archive = "49a612d802869bca1b5f063489c742c73c8f73d8aeae417ab514ab4d52cd722c"
+summary = "Every function of canister 0.2.52 ends and never panics, whatever it is given. That it reads and writes `data:` URLs as the WHATWG's standards say is tested on examples, not proved."
+not-proved = [
+  "That `DataUrl::parse` gives the type and the body that the URL holds. A mistake that gave another body would break no proof.",
+  "That `parse` reads back what `to_url` wrote.",
+  "Which URLs `parse` refuses, which types `to_url` refuses, and with which error.",
+  "That `mime_type`, `body` and `into_parts` return what `new` was given.",
+  "That canister uses basilisk and mimic rightly. What is proved of these two crates says nothing of a `data:` URL.",
+]

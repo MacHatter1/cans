@@ -1,0 +1,8 @@
+schema = 1
+name = "dataframe_calendar"
+kind = "lib"
+version = "0.4.0"
+toolchain = "0.27.376"
+description = "Dates and timestamps in the Gregorian calendar: parsed, split into their parts, and rounded down to a day, month or year"
+homepage = "https://github.com/alexvresearch/rattle-dataframe"
+license = "Apache-2.0"

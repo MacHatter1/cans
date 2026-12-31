@@ -9,20 +9,31 @@ exact commit of every published version. The source itself stays in its author's
 
 ## Submit a crate
 
+There are two ways:
+
+- **[Fill in the form](https://github.com/rattlerack/cans/issues/new?template=submit-a-crate.yml).** You say where the crate is, and someone from the
+  community prepares it. Your repository needs no new files.
+- **Open a pull request.** It takes a few more steps and is faster.
+
+### By a pull request
+
 A crate is prepared with rack. It is installed with apt, and `rack setup` then installs the Rattle toolchain:
 [Install rack](https://rattlerack.com/install) has the lines to run.
 
-Open a pull request here, using its template. It adds or changes one file, `cans/NAME.toml`. Your source stays in your own
+Open a pull request here, using its template. It adds or changes the crate's entry, `cans/NAME.toml`, and gives a new crate its
+category in `uses.json`. Your source stays in your own
 repository. Once it is merged by the community, the crate is available in the registry: anyone adds a library with
 `rack add NAME`, and installs a program with `rack install NAME`.
 
 [CONTRIBUTING.md](CONTRIBUTING.md) says what the file holds.
 
-| Folder | Holds |
+| File or folder | Holds |
 |---|---|
 | `cans/` | an entry for each can, `NAME.toml` |
 | `recipes/` | the packaging of a version whose author keeps none in the repository, `NAME/VERSION.toml` |
+| `proved/` | in plain words, what is proved of a version and what is not, `NAME/VERSION.toml`, for the crate's page |
 | `schema/` | the format of an entry, for editors |
+| `uses.json` | the category of each crate, for the list on rattlerack.com |
 
 The entries, recipes and other files of this repository are under the [Apache License 2.0](LICENSE). A crate itself is under its author's
 licence, which its page on rattlerack.com names.
