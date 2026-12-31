@@ -1,0 +1,10 @@
+schema = 1
+archive = "4171af97fd19f226f1d2a40ff9a2035f5945414a18b24251631baa5c3a75afef"
+summary = "Every function of forktongue 0.3.68 ends and never panics, whatever it is given. That it reads, checks and writes domain names as Unicode's standard UTS #46 says is tested, not proved."
+not-proved = [
+  "Which names are accepted, and what they become. A mistake that let a forbidden character through, or turned one name into another, would break no proof.",
+  "That `to_ascii` and `to_unicode` undo each other, and that `punycode::decode` undoes `punycode::encode`.",
+  "That an `Options` does what its settings say, and that a call without one has the settings of `Options::new`.",
+  "That a refused name gets the right error.",
+  "The limits on the length of a label and of a name.",
+]

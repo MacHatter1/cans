@@ -1,0 +1,10 @@
+schema = 1
+archive = "bb48bf0911a35d1dc59cb3e2ade3f4ecc67fa7c46a901d9b630c0ef55b339316"
+summary = "Every function of scrawl 0.16.195 ends and never panics, whatever it is given. That it draws the right pixels is tested, not proved."
+not-proved = [
+  "That a fill, a stroke, a gradient or a picture laid over another gives the right pixels. A mistake that drew nothing at all would break no proof.",
+  "That no color in a `Picture` or a `Pixel` is above its alpha.",
+  "That a drawing that returns an error leaves the picture as it was.",
+  "That a drawing keeps to the work that `with_max_work` allows, and how long it takes.",
+  "Anything about the results of the other public functions, such as `Path::bounds`, `Path::contains` and `Path::stroked`.",
+]

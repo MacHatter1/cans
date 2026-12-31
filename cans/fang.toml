@@ -1,0 +1,12 @@
+schema = 1
+owner = "hvckfy"
+owner-id = 174900658
+bot = false
+
+[[version]]
+version = "0.2.0"
+repository = "https://github.com/hvckfy/Rattle-Fang"
+folder = "."
+commit = "e3208adf799efaafacedc46cbd19f555db5da46f"
+sha256 = "ee52cf4071c34b00bc36fbc4804d2094cf288763151ce1c36a6dadc5d9235efe"
+recipe = "5df2dc0ca2ba044747aeb9a4a3b6e32b8d9a6ecaf7f87f4924167d2875e3d7e5"

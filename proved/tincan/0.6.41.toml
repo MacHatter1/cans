@@ -1,0 +1,24 @@
+schema = 1
+archive = "005186da5558f60646ebb41d9df0f1dfb8861b6a9377d9ac085b97cee5957901"
+summary = "Every function of tincan 0.6.41 returns exactly what the crate's definition of a frame says, for every input. By that definition, reading the frame of some bytes gives the same bytes, and a frame of them with another checksum is refused."
+not-proved = [
+  "That the definition is the one you want. It is in `specs/Packet.antt`, and the proofs are only as good as it is, and as the definitions of hexbite and buzztail that it uses.",
+  "That every changed frame is refused. Other bytes can have the same checksum, and a CRC does not protect against a change made on purpose.",
+  "How long a call takes.",
+]
+
+[[proved]]
+functions = ["encode"]
+says = "`encode` writes the bytes as lowercase hexadecimal digits, then a `:`, then their checksum as eight more digits. For more than 65,536 bytes it returns `TooLarge` instead."
+
+[[proved]]
+functions = ["decode"]
+says = "`decode` returns the bytes of a text that has exactly this form. It returns `InvalidChecksum` if only the checksum is wrong, and `InvalidFrame` for any other text. If more than 131,072 bytes stand before the first `:`, it returns `TooLarge`, whatever they are."
+
+[[proved]]
+functions = ["encode", "decode"]
+says = "The digits are those of hexbite's definition of hexadecimal text, and the checksum is that of buzztail's definition of CRC-32."
+
+[[proved]]
+functions = ["encode", "decode"]
+says = "The definitions of writing and reading fit together: the frame of at most 65,536 bytes reads as the same bytes. The same frame with the digits of any other checksum reads as `InvalidChecksum`."

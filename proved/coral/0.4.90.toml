@@ -1,0 +1,13 @@
+schema = 1
+archive = "471f3dd598fb701345dddbd46c1ef74cad7c3cc8728a59a60de309f0633bb048"
+summary = "Every function of coral 0.4.90 ends and never panics, and `Color::values` never returns a NaN. That the colors are the right ones is tested, not proved."
+not-proved = [
+  "That a color is the right one after it is converted, mixed, brought into the range of a screen or made into bytes. A mistake that made every color black would break no proof.",
+  "That the numbers are in their ranges, such as an alpha from 0 to 1 and a hue from 0 to 360 degrees, and that none is infinite.",
+  "That `components` and `alpha` return no NaN. The proof is of `values` alone.",
+  "Which CSS text is read, as which color, and how a color is written.",
+]
+
+[[proved]]
+functions = ["Color::values"]
+says = "None of the four numbers that `Color::values` returns is a NaN, whatever the color was made from."
