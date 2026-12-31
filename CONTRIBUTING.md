@@ -63,9 +63,26 @@ A crate whose author wants no packaging files in the repository is added with a 
 3. In the crate's folder of the clone, on Ubuntu 24.04, run
    `rack can prepare --recipe PATH/TO/recipes/NAME/VERSION.toml --out ~/prepared`. It builds the crate with every proof checked and runs
    its tests.
-4. Add the table from `~/prepared/version.toml` to `cans/NAME.toml`. Its `recipe` is the SHA-256 of the recipe, so prepare again if you change
-   that. The entry's `owner` is the author.
+4. Add the table from `~/prepared/version.toml` to `cans/NAME.toml`. Its `recipe` is the SHA-256 of the recipe, so prepare again if you
+   change that. The entry's `owner` is the author.
 5. Open one pull request with the entry, the recipe and, for a new crate, [its category](#give-a-new-crate-its-category).
+
+When the crate uses libraries of the toolchain such as `alloc` or `arena`, the table has a line for them:
+
+```toml
+libraries = { example = ["alloc"], "example.tests" = ["arena", "process"], "example.build" = ["heap"] }
+```
+
+rack asks the compiler which ones the crate `example` needs, which ones only its tests do, and which ones its build script does, and writes the line. Never write or
+change it by hand: the registry makes the crate's build file from it, and refuses the version if that is another than the one prepared. A crate
+that needs none has no such line.
+
+When a build of the crate, or of a crate below it, needs a package of Ubuntu that rack does not, such as the headers of a C library, add the packages to the table
+yourself, for rack does not know them:
+
+```toml
+packages = ["libssl-dev"]
+```
 
 Every version has a recipe of its own, and a published version's recipe never changes. A crate whose folder has a `rack.toml` of its author's
 takes none.
