@@ -73,6 +73,7 @@
   {
     "category": "Hashes, checksums and cryptography",
     "crates": [
+      "rattle_tls_crypto",
       "shed",
       "tinseal",
       "buzztail"
