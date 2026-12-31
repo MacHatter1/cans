@@ -55,6 +55,7 @@
   {
     "category": "HTML, CSS and JavaScript",
     "crates": [
+      "flint",
       "flint_automation",
       "flint_css",
       "flint_font",
